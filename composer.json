@@ -1,0 +1,21 @@
+{
+    "name": "company/realestate-suite",
+    "description": "Real Estate CRM + HRMS + Payroll + Attendance + Sales Target Management System",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-gd": "*",
+        "ext-mbstring": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

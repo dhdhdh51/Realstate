@@ -1,0 +1,12 @@
+/vendor/
+.env
+storage/database.sqlite
+storage/cache/*
+storage/logs/*
+public/uploads/*
+!public/uploads/.gitkeep
+!storage/cache/.gitkeep
+!storage/logs/.gitkeep
+.DS_Store
+Thumbs.db
+*.log
